@@ -73,5 +73,8 @@ Contact
 🛠️ Languages & Tools
 ----------------------------------------                    
 <p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,sqlite" />
+</p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,pycharm,windows" />
 </p>
